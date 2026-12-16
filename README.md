@@ -1,26 +1,87 @@
-## Hey there!👋
-I'm Adi, a Computer Science & Engineering undergraduate.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Aditya Panda: CS & Engineering undergrad working across product, data and quant" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-## 🔭 Currently
-Building Bloomunity: A community-led sustainability platform (product, growth & data).
+<!--
+  CONTACT ROW: fill in your links, then delete the two comment lines around this block.
+  Recruiters look for this first, so keep it right under the banner.
 
-Exploring MFRA-aligned projects and internships in product, data or quant/strategy roles.
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="LINK-TO-RESUME-PDF"><img src="https://img.shields.io/badge/Résumé-PDF-2dd4bf?style=flat-square&logo=readdotcv&logoColor=white" alt="Résumé"></a>
+</p>
+-->
 
-## 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=panda-aditya&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=panda-aditya&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=panda-aditya&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+### Hi, I'm Adi 👋
 
----
-[![](https://visitcount.itsvg.in/api?id=panda-aditya&icon=0&color=0)](https://visitcount.itsvg.in)
+I'm a **Computer Science & Engineering undergrad** who likes building practical systems and then using data to decide what to build next.
 
-## ☕ Fun Facts
-Deep Interests: Computer Science, Mathematics, Data Science and building practical systems.
+- 🌱 **Building:** [Bloomunity](#-featured-work), a community-led sustainability platform, where I work across **product, growth and data**
+- 🎯 **Looking for:** internships in **product management, data science / analytics, or quant & strategy**
+- 🌍 **Background:** I've lived in **New York, Mumbai and Chennai** and work well on cross-cultural, global teams
 
-Lived In: NYC, Mumbai and Chennai; I enjoy cross-cultural teams and global internship programmes.
+## 🚀 Featured work
 
-Hobbies: Basketball, Gym, building things from scratch
+<table>
+<tr>
+<td valign="top">
 
+#### 🌱 Bloomunity
+A community-led sustainability platform.
 
+**My role:** product, growth & data<br>
+<!-- One line on impact helps a lot, e.g. "Grew to N members in M months" or "Built the analytics pipeline that ..." -->
+
+<!-- Add a link when it's public: [Website](https://...) · [Repo](https://github.com/panda-aditya/...) -->
+
+</td>
+<!--
+  SECOND PROJECT: pick your strongest data/ML or engineering repo,
+  fill this in, then delete the comment markers so the cell shows.
+
+<td width="50%" valign="top">
+
+#### 📈 Project name
+One sentence: what it does and why it matters.
+
+**Stack:** Python · Pandas · scikit-learn<br>
+**Result:** the number that shows it works (accuracy, users, speed-up, ...)
+
+[Repo](https://github.com/panda-aditya/REPO) · [Demo](https://...)
+
+</td>
+-->
+</tr>
+</table>
+
+## 🧰 Toolkit
+
+<table>
+<tr><td><b>Languages</b></td><td>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td></tr>
+<tr><td><b>Data & ML</b></td><td>
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+</td></tr>
+<tr><td><b>Web & Cloud</b></td><td>
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+</td></tr>
+<tr><td><b>Product & Design</b></td><td>
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</td></tr>
+</table>
+
+## 🏀 Off the keyboard
+
+Basketball, the gym, and building things from scratch. Interested in maths, data science and how good products get made.
